@@ -1,4 +1,4 @@
-VLF SID Neural Studio V1.0 BETA (151226) - LICENSING
+VLF SID Neural Studio V1.1 BETA (161226) - LICENSING
 
 Copyright (C) 2026 Andrew Thornett, Lichfield Radio Observatory (astronomy.me.uk), with the assistance of Claude AI
 (Anthropic).

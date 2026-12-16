@@ -1,0 +1,18 @@
+VLF SID Neural Studio V1.1 BETA (161226) - DISCLAIMER
+
+EXPERIMENTAL. VLF SID Neural Studio is an experimental machine-learning project. Its physics model and neural network
+learn from a limited set of recordings at one observatory, and what they report are approximations that can be
+imprecise or wrong. They are not an authoritative account of how the ionosphere responds to solar flares, and they are
+not new measurements. Where they agree with established ionospheric physics, that is a check on the method; where they
+disagree, the likeliest cause is the method or the data, not a discovery. For anything important, rely on the GOES
+record, established physics and the peer-reviewed literature.
+
+PERMANENT BETA. This is amateur-produced software, given free in the hope that it is useful, with NO GUARANTEE of any
+kind. No liability is accepted for any damage or loss from its use (to your data, computer or anything else), and its
+security is not guaranteed. Use it at your own risk.
+
+The results - SID detections, response parameters, clock corrections, the network's SID probabilities and its
+estimates of flare class - are estimates. Check them against your own judgement and the GOES record before relying
+on them.
+
+Please report problems and ideas: Feedback... in the program, or email contact@astronomy.me.uk (astronomy.me.uk).

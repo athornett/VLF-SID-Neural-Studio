@@ -1,4 +1,4 @@
-VLF SID Neural Studio V1.0 (151226) - the analysis and build scripts
+VLF SID Neural Studio V1.1 (161226) - the analysis and build scripts
 
 The analysis of the Lichfield Radio Observatory data (run in this order; paths to the raw data are in common.py):
   ingest.py          Radio SkyPipe (.spd) and SuperSID (.csv) files -> 1-minute series

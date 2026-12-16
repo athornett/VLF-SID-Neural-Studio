@@ -13,8 +13,8 @@ from vlfsid_model import (ModelPackage, window_planes, static_features, T_WIN, T
 
 # ------------------------------------------------------------------------------------------ project (program layer)
 APP_NAME = "VLF SID Neural Studio"
-APP_VERSION = "V1.0"
-APP_DATE = "151226"
+APP_VERSION = "V1.1"
+APP_DATE = "161226"
 
 def app_dir():
     base = os.environ.get("LOCALAPPDATA") or os.path.expanduser("~/.local/share")
@@ -458,6 +458,7 @@ def html_report(P, folder):
 
 ABOUT_HTML = f"""
 <h2>{APP_NAME} {APP_VERSION}_{APP_DATE}</h2>
+<p style='background:#fff4e0;border:1px solid #e0a040;padding:6px'><b>Status: Experimental.</b> The physics model and the neural network learn from a limited set of recordings; their results are approximations that can be wrong. They are not an authoritative account of how the ionosphere responds to flares, and not new measurements. Rely on the GOES record, established physics and the peer-reviewed literature for anything important. See DISCLAIMER.txt.</p>
 <p>Sudden ionospheric disturbance (SID) analysis for VLF receivers, built from three receivers of
 <b>Lichfield Radio Observatory</b> (Andrew Thornett, <a href='https://www.astronomy.me.uk'>www.astronomy.me.uk</a>):
 a UKRAA VLF receiver on DHO38 23.4 kHz (Radio SkyPipe), a SuperSID monitor on several transmitters and a 134 cm loop

@@ -1,4 +1,4 @@
-"""Build VLF SID Neural Studio V1.0 (151226): the calculations module (vs_core, with the C++ core embedded), the
+"""Build VLF SID Neural Studio V1.1 (161226): the calculations module (vs_core, with the C++ core embedded), the
 embedded scripts and network, the GNU Radio flowgraph (main edition) and the small-blocks edition.
 
 Pattern and the manuals window / feedback form from Andrew Thornett's 1420MHz Neural Studio and 1420MHz Galaxy Studio
@@ -27,16 +27,17 @@ OUT = os.path.join(PKG, 'grc')
 MAN = os.path.join(PKG, 'manuals')
 GS_GRC = ('D:/1420MHz Drift Line Studio (ezRA GUI) by A Thornett/1420MHz Galaxy Studio by A Thornett/'
           '1420MHz_Galaxy_Studio_V1.6_Complete_091226/1420MHz_Galaxy_Studio_V1.6_GRC/1420MHz_Galaxy_Studio_V1.6.grc')
-VER, DATE, FN = 'V1.0', '151226', 'VLF_SID_Neural_Studio'
+VER, DATE, FN = 'V1.1', '161226', 'VLF_SID_Neural_Studio'
 NAME = 'VLF SID Neural Studio'
 M = dict(grc='%s_%s_Manual_%s.docx' % (FN, VER, DATE), small='%s_%s_small_blocks_Manual_%s.docx' % (FN, VER, DATE),
          sa='%s_Standalone_%s_Manual_%s.docx' % (FN, VER, DATE),
          bg='%s_%s_small_blocks_Block_Guide_%s.docx' % (FN, VER, DATE))
 MODEL_SRC = os.path.join(os.path.dirname(HERE), 'out', 'models', 'VLF_SID_LRO_V1.0_151226.vlfsid')
-DISCLAIMER = ('PERMANENT BETA. Amateur-produced software, given free in the hope that it is useful, with NO GUARANTEE of '
+DISCLAIMER = ('EXPERIMENTAL. VLF SID Neural Studio is an experimental machine-learning project. Its physics model and neural network learn from a limited set of recordings at one observatory, and what they report are approximations that can be imprecise or wrong. They are not an authoritative account of how the ionosphere responds to solar flares, and they are not new measurements. Where they agree with established ionospheric physics, that is a check on the method; where they disagree, the likeliest cause is the method or the data, not a discovery. For anything important, rely on the GOES record, established physics and the peer-reviewed literature.'
+              ' PERMANENT BETA. Amateur-produced software, given free in the hope that it is useful, with NO GUARANTEE of '
               'any kind. No liability is accepted for any damage or loss from its use; its security is not guaranteed. '
               'Use it at your own risk. Please report problems and ideas (Feedback..., or contact@astronomy.me.uk).')
-README = '''=====  VLF SID NEURAL STUDIO  V1.0 BETA  (151226)  =====
+README = '''=====  VLF SID NEURAL STUDIO  V1.1 BETA  (161226)  =====
 Sudden ionospheric disturbances (SIDs) from VLF receivers, with the GOES X-ray satellites: read UKRAA / Radio SkyPipe,
 SuperSID and Spectrum Lab data (even chart screenshots), download the GOES flux and flare lists, fit the ionosphere's
 response to every flare (physics model, C++ core), scan for SIDs with a neural network that you can teach your own
@@ -54,6 +55,7 @@ A tiny stream (vs_idle_src -> vs_idle_sink) gives the scheduler something to run
 VERSION HISTORY
   V1.0  15 Dec 2026  First version: Lichfield Radio Observatory UKRAA (DHO38 23.4 kHz), SuperSID (8 transmitters)
                      and 134 cm loop data, clock audit against GOES, null-calibrated flare response model, SID network.
+  V1.1  16 Dec 2026  Marked as an experimental machine-learning project (About tab, DISCLAIMER.txt, manuals).
 '''
 
 # ====================================================================== the calculations: vs_core

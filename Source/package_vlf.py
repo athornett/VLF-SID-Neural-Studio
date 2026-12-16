@@ -1,4 +1,4 @@
-"""Package VLF SID Neural Studio V1.0 (151226): the release folder with the GRC, small-blocks and Standalone
+"""Package VLF SID Neural Studio V1.1 (161226): the release folder with the GRC, small-blocks and Standalone
 versions (with the offline-bundle maker), the manuals, the analysis report and the source, the licence files, a
 SHA-256 manifest and the ZIP.
 
@@ -20,7 +20,7 @@ PKG = os.path.join(ROOT, 'package')
 GS = ('D:/1420MHz Drift Line Studio (ezRA GUI) by A Thornett/1420MHz Galaxy Studio by A Thornett/'
       '1420MHz_Galaxy_Studio_V1.6_Complete_091226')
 GS_SA = GS + '/1420MHz_Galaxy_Studio_Standalone_V1.6'
-VER, DATE = 'V1.0', '151226'
+VER, DATE = 'V1.1', '161226'
 FN = 'VLF_SID_Neural_Studio'
 REL = FN + '_%s_Complete_%s' % (VER, DATE)
 GRC = FN + '_%s.grc' % VER
@@ -33,7 +33,14 @@ CONDA_PKGS = 'numpy scipy pyqt pyyaml matplotlib h5py pillow plotly'
 MF_URL = 'https://github.com/conda-forge/miniforge/releases/download/25.11.0-0/Miniforge3-Windows-x86_64.exe'
 MF_SHA = '92df4871de8838c5651aa799aff9cdf2c770e1d0695e4654a5419640802b6b4c'
 
-DISCLAIMER = '''VLF SID Neural Studio V1.0 BETA (151226) - DISCLAIMER
+DISCLAIMER = '''VLF SID Neural Studio V1.1 BETA (161226) - DISCLAIMER
+
+EXPERIMENTAL. VLF SID Neural Studio is an experimental machine-learning project. Its physics model and neural network
+learn from a limited set of recordings at one observatory, and what they report are approximations that can be
+imprecise or wrong. They are not an authoritative account of how the ionosphere responds to solar flares, and they are
+not new measurements. Where they agree with established ionospheric physics, that is a check on the method; where they
+disagree, the likeliest cause is the method or the data, not a discovery. For anything important, rely on the GOES
+record, established physics and the peer-reviewed literature.
 
 PERMANENT BETA. This is amateur-produced software, given free in the hope that it is useful, with NO GUARANTEE of any
 kind. No liability is accepted for any damage or loss from its use (to your data, computer or anything else), and its
@@ -46,7 +53,7 @@ on them.
 Please report problems and ideas: Feedback... in the program, or email contact@astronomy.me.uk (astronomy.me.uk).
 '''
 
-LICENSING = '''VLF SID Neural Studio V1.0 BETA (151226) - LICENSING
+LICENSING = '''VLF SID Neural Studio V1.1 BETA (161226) - LICENSING
 
 Copyright (C) 2026 Andrew Thornett, Lichfield Radio Observatory (astronomy.me.uk), with the assistance of Claude AI
 (Anthropic).
@@ -81,7 +88,7 @@ feedback_address.txt holds the address the Send feedback form uses: contact@astr
 To send feedback somewhere else, set the environment variable VS_FEEDBACK_TO to another address before starting.
 '''
 
-README_TOP = '''=====  VLF SID NEURAL STUDIO  V1.0 BETA  (151226)  =====
+README_TOP = '''=====  VLF SID NEURAL STUDIO  V1.1 BETA  (161226)  =====
 Sudden ionospheric disturbances (SIDs) from VLF receivers, with the GOES X-ray satellites and a neural network.
 Andrew Thornett, Lichfield Radio Observatory (astronomy.me.uk), with the assistance of Claude AI (Anthropic).
 Free software, GNU AGPL-3.0.
@@ -99,9 +106,9 @@ WHAT IT DOES
   * Day view with quiet-day curves, 3D views of the relationships, CSV catalogue and HTML report.
 
 THREE VERSIONS (the same program)
-  VLF_SID_Neural_Studio_V1.0_GRC/               open VLF_SID_Neural_Studio_V1.0.grc in GNU Radio Companion (3.10+)
-  VLF_SID_Neural_Studio_V1.0_small_blocks_GRC/  the same, its code split into small blocks (see the Block Guide)
-  VLF_SID_Neural_Studio_Standalone_V1.0/        no GNU Radio needed: run _1_INSTALL_... once, then _2_RUN_...
+  VLF_SID_Neural_Studio_V1.1_GRC/               open VLF_SID_Neural_Studio_V1.1.grc in GNU Radio Companion (3.10+)
+  VLF_SID_Neural_Studio_V1.1_small_blocks_GRC/  the same, its code split into small blocks (see the Block Guide)
+  VLF_SID_Neural_Studio_Standalone_V1.1/        no GNU Radio needed: run _1_INSTALL_... once, then _2_RUN_...
                                                 Make_Offline_Bundle_Run-as-administrator.bat makes a ZIP with every
                                                 file needed (Python, packages, PyTorch, GOES data) for a computer
                                                 without internet.
@@ -113,11 +120,11 @@ THREE VERSIONS (the same program)
   GNU Radio versions: also install h5py, Pillow and plotly (and PyTorch for training) into GNU Radio's Python -
   run Install_extra_packages_for_GNU_Radio.bat in the GRC folder (radioconda), or see the manual.
 
-PERMANENT BETA - see DISCLAIMER.txt. Licence: LICENSE.txt and LICENSING.txt.
+EXPERIMENTAL machine-learning project and PERMANENT BETA - see DISCLAIMER.txt. Licence: LICENSE.txt and LICENSING.txt.
 Feedback: Feedback... in the program, or contact@astronomy.me.uk
 '''
 
-READ_ME_FIRST = '''VLF SID Neural Studio Standalone V1.0 BETA (151226) - no GNU Radio needed
+READ_ME_FIRST = '''VLF SID Neural Studio Standalone V1.1 BETA (161226) - no GNU Radio needed
 1. Unzip to a short path you can write, e.g. D:\\VLF (not in Program Files; very deep folders can pass
    Windows' 260-character path limit and make the installer fail).
 2. Right-click _1_INSTALL_VLF_SID_NEURAL_STUDIO_RUN_AS_ADMINISTRATOR.bat -> Run as administrator (once). It uses the
@@ -135,7 +142,7 @@ OFFLINE BUNDLE (to give the program to someone whose computer has no internet)
    where the program looks for them (GOES tab - Load GOES from folder).
 
 Linux / macOS: sh _1_INSTALL_VLF_SID_NEURAL_STUDIO.sh, then sh _2_RUN_VLF_SID_NEURAL_STUDIO.sh (internet needed).
-Manual: VLF_SID_Neural_Studio_Standalone_V1.0_Manual_151226.docx (also inside the program: F1).
+Manual: VLF_SID_Neural_Studio_Standalone_V1.1_Manual_161226.docx (also inside the program: F1).
 PERMANENT BETA - see DISCLAIMER.txt.
 '''
 
@@ -445,7 +452,7 @@ echo Installing h5py, Pillow and plotly from conda-forge into this Python...
 call conda install -y -c conda-forge h5py pillow plotly
 echo Installing PyTorch (CPU) for training the SID network (optional, about 200 MB)...
 python -m pip install --no-input torch --index-url https://download.pytorch.org/whl/cpu
-echo Done. Open VLF_SID_Neural_Studio_V1.0.grc in GNU Radio Companion and press Run (F6).
+echo Done. Open VLF_SID_Neural_Studio_V1.1.grc in GNU Radio Companion and press Run (F6).
 pause
 '''
 
@@ -610,7 +617,7 @@ def source(d):
     os.makedirs(os.path.join(d, 'cpp'))
     for f in ('vlfsid_core.cpp', 'vlfsid_core.dll'):
         shutil.copy(os.path.join(HERE, 'cpp', f), os.path.join(d, 'cpp', f))
-    write(os.path.join(d, 'README_SOURCE.txt'), '''VLF SID Neural Studio V1.0 (151226) - the analysis and build scripts
+    write(os.path.join(d, 'README_SOURCE.txt'), '''VLF SID Neural Studio V1.1 (161226) - the analysis and build scripts
 
 The analysis of the Lichfield Radio Observatory data (run in this order; paths to the raw data are in common.py):
   ingest.py          Radio SkyPipe (.spd) and SuperSID (.csv) files -> 1-minute series
@@ -632,7 +639,7 @@ The program: app_layer.py (program layer), vs_gui.py (window), build_vlf.py (GRC
 def report(d):
     out = os.path.join(ROOT, 'out')
     shutil.copytree(os.path.join(out, 'report'), d)
-    os.replace(os.path.join(d, 'index.html'), os.path.join(d, 'VLF_SID_Analysis_Report_V1.0_151226.html'))
+    os.replace(os.path.join(d, 'index.html'), os.path.join(d, 'VLF_SID_Analysis_Report_V1.1_161226.html'))
     for f in ('results.json', 'results_3d.json', 'thresholds.json', 'clock_model.json'):
         if os.path.exists(os.path.join(out, f)):
             shutil.copy(os.path.join(out, f), d)
@@ -641,7 +648,7 @@ def report(d):
     R = json.load(open(os.path.join(out, 'flare_responses.json')))
     keys = ['chan', 'flare_id', 'sat', 'cls', 'peak_flux', 'dlogF', 'chi_mid', 'chi_max', 'contaminated', 'det', 'k', 'snr',
             'kerr', 'amp', 'amp_sig', 'tau', 'delay', 't_model_peak_lag', 'frac', 'shift']
-    with open(os.path.join(d, 'flare_responses_V1.0_151226.csv'), 'w', newline='', encoding='utf-8') as fh:
+    with open(os.path.join(d, 'flare_responses_V1.1_161226.csv'), 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh)
         w.writerow(['peak_utc'] + keys)
         for r in R:

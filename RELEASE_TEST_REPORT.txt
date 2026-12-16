@@ -1,3 +1,15 @@
+VLF SID Neural Studio V1.1 BETA (161226) - release test report, 16 December 2026
+
+V1.1 changes only text: the program is marked as an experimental machine-learning project (About tab, DISCLAIMER.txt,
+README, manuals, launcher). The calculations, the C++ core and the built-in network are unchanged from V1.0.
+
+V1.1 checks (Windows 10):
+  Standalone self-test, main and small-blocks flowgraphs: packages OK, window test OK, C++ core loaded, physics model
+  recovers the synthetic SID (k -2.56, tau 5, delay 3), network P(SID) 0.52 / 0.99: OK. Both .grc files contain the
+  V1.1 About text. Not repeated for V1.1: the end-to-end run and the offline bundle test (calculations unchanged).
+
+========== V1.0 report (15 December 2026), still valid for the calculations ==========
+
 VLF SID Neural Studio V1.0 BETA (151226) - release test report, 15 December 2026
 
 Standalone self-test (Check_VLF_SID_Neural_Studio / --selftest), Windows 10, Python 3.14:   OK

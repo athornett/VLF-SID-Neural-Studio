@@ -7,7 +7,7 @@ import importlib.util
 import yaml
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GRC = os.path.join(os.path.dirname(HERE), 'VLF_SID_Neural_Studio_V1.0.grc')
+GRC = os.path.join(os.path.dirname(HERE), 'VLF_SID_Neural_Studio_V1.1.grc')
 
 
 def years(spec):

@@ -36,9 +36,9 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(HERE, 'grlite', 'compat'))   # gnuradio / pmt stand-ins
 sys.path.insert(0, HERE)
 
-DEFAULT_GRC = os.path.join(ROOT, 'VLF_SID_Neural_Studio_V1.0.grc')
-SMALL_BLOCKS_GRC = os.path.join(ROOT, 'VLF_SID_Neural_Studio_V1.0_small_blocks.grc')
-VERSION = 'V1.0 BETA (15 Dec 2026)'
+DEFAULT_GRC = os.path.join(ROOT, 'VLF_SID_Neural_Studio_V1.1.grc')
+SMALL_BLOCKS_GRC = os.path.join(ROOT, 'VLF_SID_Neural_Studio_V1.1_small_blocks.grc')
+VERSION = 'V1.1 BETA (16 Dec 2026) - EXPERIMENTAL'
 os.environ['EZRA_GUI_STANDALONE'] = '1'   # the Manuals window opens at the Standalone manual
 
 
@@ -171,7 +171,7 @@ def selftest():
         return False
 
 
-BUNDLED_GRC_SHA256 = {'VLF_SID_Neural_Studio_V1.0.grc': 'a110377d8efc9eb19ab28007d19e817d41ffde54287604324e67981545905ce8', 'VLF_SID_Neural_Studio_V1.0_small_blocks.grc': '5a73ad9c6e1b6990e772be84b8ef23bdcffeec38cee173b220417127ba69ae6a'}      # written by the package build
+BUNDLED_GRC_SHA256 = {'VLF_SID_Neural_Studio_V1.1.grc': '741813488f17c56a000cef73a3d7a54b8f642161cdee848f77a80fb1da7e6854', 'VLF_SID_Neural_Studio_V1.1_small_blocks.grc': '92970e3e0a4011d1c0d5d54923ed792c6dcef14d68414189237eb639000862b9'}      # written by the package build
 
 
 def grc_trust(path):

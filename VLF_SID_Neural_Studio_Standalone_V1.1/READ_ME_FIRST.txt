@@ -1,4 +1,4 @@
-VLF SID Neural Studio Standalone V1.0 BETA (151226) - no GNU Radio needed
+VLF SID Neural Studio Standalone V1.1 BETA (161226) - no GNU Radio needed
 1. Unzip to a short path you can write, e.g. D:\VLF (not in Program Files; very deep folders can pass
    Windows' 260-character path limit and make the installer fail).
 2. Right-click _1_INSTALL_VLF_SID_NEURAL_STUDIO_RUN_AS_ADMINISTRATOR.bat -> Run as administrator (once). It uses the
@@ -16,5 +16,5 @@ OFFLINE BUNDLE (to give the program to someone whose computer has no internet)
    where the program looks for them (GOES tab - Load GOES from folder).
 
 Linux / macOS: sh _1_INSTALL_VLF_SID_NEURAL_STUDIO.sh, then sh _2_RUN_VLF_SID_NEURAL_STUDIO.sh (internet needed).
-Manual: VLF_SID_Neural_Studio_Standalone_V1.0_Manual_151226.docx (also inside the program: F1).
+Manual: VLF_SID_Neural_Studio_Standalone_V1.1_Manual_161226.docx (also inside the program: F1).
 PERMANENT BETA - see DISCLAIMER.txt.
