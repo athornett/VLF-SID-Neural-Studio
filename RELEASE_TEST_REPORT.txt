@@ -1,0 +1,38 @@
+VLF SID Neural Studio V1.0 BETA (151226) - release test report, 15 December 2026
+
+Standalone self-test (Check_VLF_SID_Neural_Studio / --selftest), Windows 10, Python 3.14:   OK
+  packages numpy, scipy, PyYAML, PyQt5, matplotlib, h5py, Pillow, PyTorch: OK; window test: OK
+  C++ core loaded from the library embedded in the .grc: VLF SID Neural Studio core V1.0_151226
+  physics model recovers a synthetic SID: k -2.56 (true -2.5), tau 5 min (5), delay 3 min (3)
+  network: P(SID) quiet day 0.52, day with a SID 0.99
+
+End-to-end test in the Standalone engine, May 2024 data (31 UKRAA .spd + SuperSID .csv files, 217 files):
+  GNU Radio version GRC and small-blocks GRC both:                                    E2E OK (230-300 s)
+  quality screen; GOES load (2024 only); clock check: UKRAA 0 min, SuperSID -26 / -33 min, 2 periods
+  corrected; 1,326 flare fits, 112 detected SIDs; network scan: 660 candidates at threshold 0.86,
+  179 with a GOES flare within 10 min; all four 3D views drawn and exported as interactive HTML;
+  HTML report written; screenshots of every tab.
+
+Both flowgraphs (with the embedded manuals) open in the Standalone engine and build the window.
+
+Built-in network VLF SID LRO V1.0 (seed 2 of 3), held-out months, daylight windows:
+  AUC SID start vs quiet: C flares 0.64, M flares 0.73 (581), X flares 0.74 (10); all windows 0.91.
+  Flare-size estimate rms 0.48 dex (constant guess 0.50). Threshold 0.86 = 3% daytime false alarms.
+
+Offline bundle, tested end to end (Windows 10):
+  Make_Offline_Bundle (GOES year 2024): Miniforge3 25.11.0-0 (SHA-256 checked), 207 conda-forge packages,
+  PyTorch 2.15 CPU + 9 wheels, 6 GOES files; bundle check 463 files OK; self-contained ZIP 799 MB.
+  The ZIP unzipped into a NEW folder whose name contains a space, then the installer run with the network
+  blocked (proxy to a dead port) into a NEW Python runtime: all packages and PyTorch installed from the bundle,
+  no download attempted, GOES files copied into place, self-test OK. End-to-end test on that installation,
+  with GOES from the bundle only: E2E OK, results identical to the build PC (1,326 fits, 112 SIDs, 660
+  network candidates, same clock offsets).
+  Fixed on the way: (1) the check for spaces in a folder name was always true, so the installer ignored
+  %LOCALAPPDATA%\EzRA_GUI; (2) the Miniforge installer fails from very long paths - it is now run from a copy
+  in %TEMP%; (3) conda did not take packages from its cache offline - the installer now installs from the
+  bundle's own files; (4) a conda Python started without "activate" could load another program's
+  libiomp5md.dll and crash numpy - the launcher now puts its own DLL folder first.
+
+Not tested here: GNU Radio Companion itself (GNU Radio is not installed on the build PC - the same
+flowgraphs were run by the Standalone engine, which runs the same blocks); the online installer on a clean
+PC (it uses the same steps, downloading instead of reading the bundle); Linux / macOS.

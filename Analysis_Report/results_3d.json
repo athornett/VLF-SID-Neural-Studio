@@ -1,0 +1,110 @@
+{
+ "response_UKRAA_DHO23.4": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_response_UKRAA_DHO23.4.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_response_UKRAA_DHO23.4.html",
+  {
+   "a": 4.619780913766764,
+   "b": 0.6648663760491286,
+   "c": -0.29265922048589793
+  }
+ ],
+ "response_SSID_DHO23.4": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_response_SSID_DHO23.4.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_response_SSID_DHO23.4.html",
+  {
+   "a": 2.7094700542813848,
+   "b": 0.6868009241323494,
+   "c": -0.09254711239959035
+  }
+ ],
+ "response_SSID_GQD19.6": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_response_SSID_GQD19.6.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_response_SSID_GQD19.6.html",
+  {
+   "a": 6.576193805323618,
+   "b": 0.6533064532574543,
+   "c": 0.14666553977872127
+  }
+ ],
+ "response_SSID_NAA24.0": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_response_SSID_NAA24.0.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_response_SSID_NAA24.0.html",
+  {
+   "a": 2.322277736590505,
+   "b": 0.6064765520298878,
+   "c": 0.035812922788601265
+  }
+ ],
+ "detection": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_detection.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_detection.html",
+  {
+   "UKRAA_DHO23.4": [
+    -2.212920016595219,
+    1.6348042742219961,
+    0.2983649021423308
+   ],
+   "SSID_DHO23.4": [
+    -1.846886527975634,
+    1.6692618109474289,
+    -0.6611525777183043
+   ],
+   "LOOP_DHO23.4": [
+    -2.037020858704344,
+    0.15413152689403375,
+    -1.931152434279069
+   ]
+  }
+ ],
+ "tau": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_tau.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_tau.html"
+ ],
+ "epoch_UKRAA": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_epoch_UKRAA_DHO23.4.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_epoch_UKRAA_DHO23.4.html",
+  {
+   "-5.88": 337,
+   "-5.62": 522,
+   "-5.38": 571,
+   "-5.12": 395,
+   "-4.88": 230,
+   "-4.62": 110,
+   "-4.38": 55,
+   "-4.12": 35,
+   "-3.88": 19,
+   "-3.62": 7
+  }
+ ],
+ "epoch_SSID_GQD": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_epoch_SSID_GQD19.6.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_epoch_SSID_GQD19.6.html",
+  {
+   "-5.88": 585,
+   "-5.62": 668,
+   "-5.38": 538,
+   "-5.12": 328,
+   "-4.88": 200,
+   "-4.62": 104,
+   "-4.38": 54,
+   "-4.12": 36,
+   "-3.88": 21,
+   "-3.62": 6
+  }
+ ],
+ "globe": [
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig\\3d_paths_globe.png",
+  "C:\\Users\\andre\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\scratch-workspaces\\05daeae1-7c80-4deb-9abd-5e7e5de87067\\050a131c-6488-4286-a257-0bfe69fdb6d4\\scratch-2026-12-15-cacb60\\vlf_sid\\..\\out\\fig3d\\3d_paths_globe.html",
+  {
+   "DHO23.4": 0.24763705103969755,
+   "FTA20.9": 0.4978540772532189,
+   "GQD19.6": 0.3605577689243028,
+   "HWU18.3": 0.3469387755102041,
+   "ICV20.27": 0.1956521739130435,
+   "GQD22.1": 0.19817073170731708,
+   "HWU21.75": 0.2440318302387268,
+   "NAA24.0": 0.17506631299734748,
+   "TFK37.5": 0.5094339622641509
+  }
+ ]
+}
