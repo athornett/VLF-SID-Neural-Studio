@@ -1,0 +1,182 @@
+VLF SID Neural Studio V1.5 BETA (261226) - release test report, 26 December 2026
+Windows 10. The files tested are the ones in this package. Test windows were kept off the screen; their pictures were looked at.
+The PC was busy with other work at the same time, so the times in brackets say nothing about the program's speed.
+
+V1.5 adds the button "Make a film...": a tour of the program, the results of the loaded recordings, or both, spoken by two
+synthesised voices. Nothing else is new. A comparison with V1.4, block by block, shows changes only in the lines that give the
+version, in the texts and in the three new blocks lro_film, film_pack and snippet_film. The C++ core, the network and the
+tables in Analysis_Report are the same files. So V1.4's report, below, still holds.
+
+One file is corrected on the way: Install_extra_packages_for_GNU_Radio.bat of the small blocks named the wrong flowgraph.
+
+THE PROGRAM
+Self-test (--selftest), both flowgraphs, with the Standalone programs' own Python:  OK
+Start through the program's own launcher, both flowgraphs: the flowgraph starts and was still running after 90 seconds.
+V1.4's window test, unchanged. It presses the program's own buttons and reads May 2024, as described in V1.4's report:
+  Main flowgraph, Standalone engine, Python 3.14, with training      34 checks, 0 failed (300 s)
+  Main flowgraph, GNU Radio 3.10.12, Python 3.12, twice              31 checks, 0 failed (226 s and 244 s)
+  Small blocks, Standalone engine                                    31 checks, 0 failed
+  Small blocks, GNU Radio 3.10.12                                    30 checks, 0 failed
+  These runs used test versions of 25 and 26 December. This release differs from them only in its date, in the words of the
+  films and in the manuals.
+  The same results as V1.4: 1,049 flare fits, 111 SIDs, and 408 candidates of the network scan, 155 of them with a GOES flare
+  within 10 minutes.
+One start of the main flowgraph in GNU Radio stood still for good, in that earlier test version, when the test opened the manuals
+window (code of V1.4). It could not be made to happen again: the manuals window was then opened 48 times in 8 starts of V1.4
+and V1.5, and the whole test ran twice without a fault. The cause is not known. Very little of the PC was free at that moment.
+
+THE FILMS
+Driven by a script in the Standalone edition, both flowgraphs, from a fresh copy of the ZIP in a folder with a space in its name:
+  Nothing loaded: the tour is prepared, 17 scenes, 9 minutes. For a film of results the program says what to load first.
+  Four months of real recordings (UKRAA and SuperSID, not in this package) with GOES data: results, 17 scenes, 7 minutes.
+  Lengths: asked for 2, 5 and 10 minutes, the films come out at 2.0 to 2.1, 5.2 to 5.3 and 7.4 to 10.6 minutes. A film is
+  shorter than asked when there is no more to say.
+  Twelve awkward sets of data, among them: no flares, no SID at all, one day only, one flare only, an unknown transmitter,
+  clocks that are wrong, channels without a good day. Each gives a film that fits the data, or a plain message.
+  All words were read, and one picture of every scene was looked at.
+  One whole film of 2 minutes ("both", with the real recordings) was made and heard by a speech recogniser: 249 words, 97.2 %
+  as in the subtitles. The differences are ways of writing (UKRAA, 13:26) and the word SID, heard as CID.
+In GNU Radio 3.10.12 (radioconda): the tour was prepared 12 times in the main flowgraph and 12 times in the small blocks, each
+time after a fresh start. No fault and no standstill. The second window that the program builds for the pictures of the tour asks
+Windows for no sound input, serial port or receiver.
+
+WHAT THE RESULTS FILM LEAVES OUT ON PURPOSE
+It gives dates and UTC times of flares and SIDs, but not the position of the receiver, no path lengths, and not the hours at
+which a transmitter was silent or another source covered it.
+
+PRIVATE DETAILS
+The package was searched, in every packed part too, for the exact position of the receiver, for numbers worked out from it (path
+lengths, the Sun's height), and for names, folders and addresses. Nothing was found that is not in the public V1.4 as well.
+
+NOT TESTED
+The installer, the offline-bundle maker, downloading GOES data inside the program, the window of GNU Radio Companion itself,
+Windows 11, Linux and macOS. Films without FFmpeg (Windows then makes the .mp4 file itself) and films on Linux.
+The clock test of V1.4 was not repeated. The pictures in the manuals are V1.4's: only the new button is missing in them.
+
+======================================================================================================================
+THE V1.4 REPORT
+
+VLF SID Neural Studio V1.4 BETA (251226) - release test report, 25 December 2026
+Windows 10. The files tested are the ones in this package. Test windows were kept off the screen; their pictures were looked at.
+The PC was busy with other work at the same time, so the times in brackets say nothing about the program's speed.
+
+V1.4 corrects five statements in V1.3's report and manuals (manual, chapter 5.7). It also leaves out the hours of the Lichfield
+SuperSID record in which a transmitter was silent for days or months, or another source covered the American signal. The clock
+corrections are those of V1.2 and V1.3. The C++ core and the weights of the built-in network are unchanged.
+
+THE PROGRAM
+Self-test (Check_VLF_SID_Neural_Studio / --selftest), both flowgraphs, with the Standalone program's own Python 3.13:  OK
+  packages OK (PyTorch is not installed there: only needed for training); window test OK; C++ core loaded; the physics
+  model recovers a synthetic SID (k -2.56, true -2.5; tau 5 min, delay 3 min); network P(SID) 0.52 quiet, 0.99 with a SID.
+Start through the program's own launcher, both flowgraphs: the window opens and the flowgraph runs.
+
+Window test: a script presses the program's own buttons and checks what comes out. It reads May 2024 (31 days of the UKRAA
+receiver and the SuperSID), screens it, loads GOES, checks and corrects the clocks, fits the flares, scans with the network,
+writes the CSV files and the HTML report, draws the day view and all four 3D views, saves and loads the network, and opens
+the manuals.
+  Main flowgraph, Standalone engine, Python 3.14, with training      34 checks, 0 failed (290 s)
+  Small blocks, Standalone engine, its own Python 3.13               31 checks, 0 failed (278 s)
+  Main flowgraph, GNU Radio 3.10.12, Python 3.12                     31 checks, 0 failed (260 s)
+  Small blocks, GNU Radio 3.10.12, Python 3.12                       30 checks, 0 failed (82 s)
+  All four runs give the same 1,049 flare fits and 111 SIDs; the network scan (not run in the last one) gives the same
+  408 candidates each time, 155 of them with a GOES flare within 10 minutes.
+  The training test (100 steps on the test month, with PyTorch) gave a new network that loads and runs.
+  Both flowgraphs were compiled by GNU Radio Companion's own compiler (grcc) and run in GNU Radio 3.10.12.
+  New checks in V1.4: the list of known spells is used for the Lichfield SuperSID only, not for a receiver elsewhere; those spells
+  hold no flare fits; the receiver site starts at whole degrees, and the network's own training windows use the same site.
+
+Against the full analysis: for May 2024 the program makes 1,037 of the same flare fits as the analysis of the whole record.
+The analysis has 102 more, all on a dark path, where neither counts a SID. In 52 of the 1,037 the verdict differs, for two main
+reasons. In the first days of the month fewer of the 14 days around are loaded. And from one month alone the program cannot
+confirm the SuperSID's clock after 16 May (it says NOT CHECKED), while the analysis knows it from the whole summer.
+
+THE CLOCKS (unchanged since V1.2)
+Clock test in the program: UKRAA June-July 2026 (60 files, recorded an hour fast) and SuperSID February-March 2025 (more than
+two hours slow), read into the window.
+  UK clock rule on (normal)                                          14 checks, 0 failed (140 s)
+  UKRAA: 60 minutes taken off all 60 files, confirmed by their save times; the clock check calls all 7 periods right.
+  SuperSID: found 133 to 160 minutes slow in all 6 periods and corrected; afterwards 5 are right, one has no clear match
+  and is reported as NOT CHECKED.
+  File times taken as recorded                                       14 checks, 0 failed (123 s)
+  With the time rule switched off, the check itself finds the UKRAA 60 minutes fast in all 7 periods and corrects it; afterwards
+  4 are right and 3 are reported as NOT CHECKED.
+
+THE NEW RULES
+Silent transmitters. The low level of the French and British signals was compared with the receiver's own noise, which can be
+measured every day from 07:00 to 08:00 UT, when DHO38 is off the air. The spells were found without using flares. As a check:
+of 168 M and X flares that V1.3 had judged inside them, 2 had passed as SIDs (1%), no more than fake flares do (2%).
+The American signal. Its high level since August 2023 stays on while DHO38 takes its daily break (all 66 days that could be
+checked), comes on at fixed clock times that follow the UK's clock changes and not those of the USA, and lacks the American
+station's weekly pause.
+Short pauses. Given one month at a time, the new rule finds about nine in ten of the hours that it finds in the whole record.
+V1.3's rule gave two quite different answers.
+Thresholds. They were chosen again, on three quarters of the recordings, and tested on the other quarter, in turn. False flares
+(real flare times moved by two days) then pass in about 3% of cases per channel. Counted per receiver, 2.4% pass on the UKRAA
+(one channel), 7.8% on the SuperSID (about four channels at a time) and 3.9% on the loop (about three).
+The result is not good in every quarter: in the UKRAA's quarters 2023 Q3, 2023 Q4, 2026 Q2 and 2026 Q3, and the SuperSID's
+2012 Q4, 2016 Q4 and 2026 Q1, there are no more SIDs than chance would give. They are marked in the tables.
+
+THE STATEMENTS
+The figures in the report and in chapter 5 of the manuals are written by scripts from the results. The five corrected
+statements were worked out by a script of their own (Source, statements.py). Run on V1.3's results, it gives V1.3's figures.
+
+THE NETWORK
+The built-in network is still the one of V1.0. Its file is now VLF SID LRO V1.2: the same weights, with the
+receiver site rounded to whole degrees. It and the one retrained for V1.3 were scored again without the
+hours that V1.4 leaves out: area under the ROC curve 0.690 (old) and 0.684 (retrained), a tie. The old one stays.
+
+FAILED ON THE WAY AND MENDED
+  - A first window test found no manuals in the flowgraph, because it was built before them. The next build has them.
+  - The manual said that the receiver's noise was measured on its other signals. It is measured in DHO38's daily break.
+  - The version notes said that the new rule for short pauses does not depend on how much is loaded. A test showed that it
+    does a little; the notes now say "hardly".
+
+NOT TESTED
+  - The installer and the offline bundle were not run again. Their files are the same as in V1.1 except for the version; they
+    were tested end to end with V1.0 (report below).
+  - Downloading GOES data inside the program was not repeated (that part is unchanged); the tests read files on this PC.
+  - The flowgraph editor window of GNU Radio Companion was not opened; its compiler and GNU Radio itself were used.
+  - The interactive 3D views need plotly, which this GNU Radio does not have; there the program says so and shows its own picture.
+  - The rules for silent transmitters on other people's recordings: there a long spell at a low level stays in (manual, 4.2).
+  - Linux and macOS.
+
+========== V1.0 report (15 December 2026), kept for the offline bundle and the C++ core, which have not changed ==========
+
+VLF SID Neural Studio V1.0 BETA (151226) - release test report, 15 December 2026
+
+Standalone self-test (Check_VLF_SID_Neural_Studio / --selftest), Windows 10, Python 3.14:   OK
+  packages numpy, scipy, PyYAML, PyQt5, matplotlib, h5py, Pillow, PyTorch: OK; window test: OK
+  C++ core loaded from the library embedded in the .grc: VLF SID Neural Studio core V1.0_151226
+  physics model recovers a synthetic SID: k -2.56 (true -2.5), tau 5 min (5), delay 3 min (3)
+  network: P(SID) quiet day 0.52, day with a SID 0.99
+
+End-to-end test in the Standalone engine, May 2024 data (31 UKRAA .spd + SuperSID .csv files, 217 files):
+  GNU Radio version GRC and small-blocks GRC both:                                    E2E OK (230-300 s)
+  quality screen; GOES load (2024 only); clock check: UKRAA 0 min, SuperSID -26 / -33 min, 2 periods
+  corrected; 1,326 flare fits, 112 detected SIDs; network scan: 660 candidates at threshold 0.86,
+  179 with a GOES flare within 10 min; all four 3D views drawn and exported as interactive HTML;
+  HTML report written; screenshots of every tab.
+
+Both flowgraphs (with the embedded manuals) open in the Standalone engine and build the window.
+
+Built-in network VLF SID LRO V1.0 (seed 2 of 3), held-out months, daylight windows:
+  AUC SID start vs quiet: C flares 0.64, M flares 0.73 (581), X flares 0.74 (10); all windows 0.91.
+  Flare-size estimate rms 0.48 dex (constant guess 0.50). Threshold 0.86 = 3% daytime false alarms.
+
+Offline bundle, tested end to end (Windows 10):
+  Make_Offline_Bundle (GOES year 2024): Miniforge3 25.11.0-0 (SHA-256 checked), 207 conda-forge packages,
+  PyTorch 2.15 CPU + 9 wheels, 6 GOES files; bundle check 463 files OK; self-contained ZIP 799 MB.
+  The ZIP unzipped into a NEW folder whose name contains a space, then the installer run with the network
+  blocked (proxy to a dead port) into a NEW Python runtime: all packages and PyTorch installed from the bundle,
+  no download attempted, GOES files copied into place, self-test OK. End-to-end test on that installation,
+  with GOES from the bundle only: E2E OK, results identical to the build PC (1,326 fits, 112 SIDs, 660
+  network candidates, same clock offsets).
+  Fixed on the way: (1) the check for spaces in a folder name was always true, so the installer ignored
+  %LOCALAPPDATA%\EzRA_GUI; (2) the Miniforge installer fails from very long paths - it is now run from a copy
+  in %TEMP%; (3) conda did not take packages from its cache offline - the installer now installs from the
+  bundle's own files; (4) a conda Python started without "activate" could load another program's
+  libiomp5md.dll and crash numpy - the launcher now puts its own DLL folder first.
+
+Not tested here: GNU Radio Companion itself (GNU Radio is not installed on the build PC - the same
+flowgraphs were run by the Standalone engine, which runs the same blocks); the online installer on a clean
+PC (it uses the same steps, downloading instead of reading the bundle); Linux / macOS.

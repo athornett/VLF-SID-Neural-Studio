@@ -1,0 +1,18 @@
+VLF SID Neural Studio V1.4 (241226) - when does the retrained network go into the package?
+Written on 24 December 2026 before any network was trained on the corrected data.
+
+DATA    Windows made by nn_data.py (the same definitions as for V1.0: 3 quiet windows per SID window) from V1.3's recordings:
+        clocks corrected, minutes with a dead receiver, a full-scale recorder or a silent transmitter left out.
+SPLIT   Held out for the comparison: months with (12*year + month) % 5 == 0, the same months as in V1.0. Neither network was
+        trained on them.  For choosing the seed: months with (12*year + month) % 5 == 2, taken from the training months.
+TRAIN   The same network and training as V1.0 (10,000 steps).  Seeds 0, 1, 2 are trained without the choosing months; the seed
+        with the best daytime AUC on them is trained once more on all training months.  That one network is compared, once.
+SCORES  On daytime windows (path sunlit) of the held-out months, the same windows for both networks:
+        1. AUC, SID windows against quiet windows, all flares   (the main score)
+        2. AUC, M and X flares only
+        3. share of M and X flares found at the threshold that lets 3% of the quiet windows through (set for each network)
+        4. error of the flare-size estimate (rms, decades of flux)
+        Uncertainty: 2,000 bootstrap samples of whole days; the same samples for both networks (paired differences).
+RULE    The new network goes into the package if its main score is at least as high as the old network's AND none of the
+        four scores is worse beyond chance (95% interval of the difference entirely on the bad side).
+        Otherwise the package keeps the old network.

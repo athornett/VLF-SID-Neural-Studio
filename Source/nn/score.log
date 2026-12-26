@@ -1,0 +1,14 @@
+held-out daytime windows: 3691 on 406 days, 1233 of them SIDs (666 C, 493 M, 8 X)
+AUC, all flares (main score)               old 0.690  new 0.684  difference -0.006 (95%: -0.017 to +0.006)
+AUC, M and X flares                        old 0.769  new 0.762  difference -0.007 (95%: -0.026 to +0.012)
+M and X flares found at 3% false alarms    old 0.353  new 0.367  difference +0.014 (95%: -0.019 to +0.055)
+flare size, rms error (decades)            old 0.465  new 0.461  difference -0.004 (95%: -0.013 to +0.004)
+old_network_at_its_threshold {'threshold': 0.86, 'quiet_above': 0.0248, 'found': {'C': 0.185, 'M': 0.32, 'X': 0.625}}
+per_class {'old': {'C': 0.6497610303550092, 'M': 0.7677608570433588, 'X': 0.8389951179820992}, 'new': {'C': 0.6431716500878422, 'M': 0.7598725525955732, 'X': 0.8725081366965012}}
+all_hours {'old': 0.9200144396029883, 'new': 0.9185912494615949}
+threshold_3pct {'old': 0.8472485542297363, 'new': 0.836476743221283}
+found_at_3pct {'old': {'C': 0.201, 'M': 0.349, 'X': 0.625}, 'new': {'C': 0.207, 'M': 0.363, 'X': 0.625}}
+size_error_of_the_average 0.48842885850527784
+training_windows_with_a_wrong_clock ['2024-09-20', 17, 52083]
+training_windows_left_out_by_v14 {'sid': [676, 6058], 'quiet': [5025, 46025]}
+RULE: the new network stays out; the package keeps the old one

@@ -1,0 +1,31 @@
+VLF SID Neural Studio V1.5 BETA (261226) - LICENSING
+
+Copyright (C) 2026 Andrew Thornett, Lichfield Radio Observatory (astronomy.me.uk), with the assistance of Claude AI
+(Anthropic).
+
+VLF SID Neural Studio is free software: you can redistribute it and/or modify it under the terms of the GNU Affero
+General Public License version 3 as published by the Free Software Foundation (AGPL-3.0-only). The full text is in
+LICENSE.txt.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License for more
+details, and DISCLAIMER.txt.
+
+What is covered: the flowgraphs (.grc) and everything embedded in them (the calculations, the C++ core and its
+source, the window, the training script, the network weights and the manuals), the Standalone launcher and engine,
+the installer and offline-bundle scripts, the analysis scripts in Source/ and the manuals.
+
+Parts from Andrew Thornett's other programs, under the same licence: the Standalone engine grlite and the offline
+bundle tools (RadioScope Standalone / 1420MHz Galaxy Studio Standalone), the Manuals window and the Send feedback
+form (1420MHz Drift Scan Studio / 1420MHz Galaxy Studio), the program pattern (1420MHz Neural Studio).
+
+The Python packages the program uses (numpy, scipy, PyQt5, matplotlib, PyYAML, h5py, Pillow, plotly, PyTorch) are
+not part of it and keep their own licences; the installer downloads them from conda-forge and the PyTorch package
+index (or takes them from an offline bundle, with their licences: see SOURCES_AND_LICENCES.txt there).
+GOES X-ray data: NOAA National Centers for Environmental Information (public domain, US Government work).
+
+The films are made by LRO Film Maker V1.1 by Andrew Thornett, which is part of this program. It uses NumPy (BSD
+licence) and Pillow (MIT-CMU licence), the voices that belong to Windows, and FFmpeg (LGPL/GPL, ffmpeg.org) if that
+is installed on the computer. FFmpeg is not supplied with this program.
+
+If you change the program and let other people use it over a network, the AGPL asks you to offer them its source.
